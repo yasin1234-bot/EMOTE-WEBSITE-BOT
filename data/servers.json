@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "name": "INDIA",
+    "api_server": "IND",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "name": "BANGLADESH",
+    "api_server": "BD",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "name": "BRAZIL",
+    "api_server": "BR",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "name": "SINGAPORE",
+    "api_server": "SG",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "name": "PAKISTAN",
+    "api_server": "PK",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "name": "INDONESIA",
+    "api_server": "ID",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "name": "MIDDLE EAST",
+    "api_server": "ME",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "name": "VIETNAM",
+    "api_server": "VN",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "name": "TAIWAN",
+    "api_server": "TW",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "name": "CIS",
+    "api_server": "CIS",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 10
+  },
+  {
+    "id": 11,
+    "name": "THAILAND",
+    "api_server": "TH",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 11
+  },
+  {
+    "id": 12,
+    "name": "UNITED STATES",
+    "api_server": "US",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 12
+  },
+  {
+    "id": 13,
+    "name": "NORTH AMERICA",
+    "api_server": "NA",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 13
+  },
+  {
+    "id": 14,
+    "name": "SOUTH AMERICA",
+    "api_server": "SAC",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 14
+  },
+  {
+    "id": 15,
+    "name": "RUSSIA",
+    "api_server": "RU",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 15
+  },
+  {
+    "id": 16,
+    "name": "SRI LANKA",
+    "api_server": "LK",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 16
+  },
+  {
+    "id": 17,
+    "name": "EUROPE",
+    "api_server": "EU",
+    "api_url": "https://emote-api-mauve.vercel.app",
+    "order": 17
+  }
+]
